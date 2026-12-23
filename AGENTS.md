@@ -13,7 +13,7 @@ File referensi untuk AI agents (Cursor, Claude, GitHub Copilot, Gemini). Detail 
 
 ## Project
 
-Ruby on Rails 7.2 HR System. Tech: Ruby 3.3, Stimulus, Chart.js. UI: Indonesia.
+Ruby on Rails 8.1 HR System. Tech: Ruby 3.3, Stimulus, Chart.js. UI: Indonesia.
 
 ## Commands
 

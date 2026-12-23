@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[7.2].define(version: 2026_03_01_000002) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_23_020036) do
   create_table "activities", force: :cascade do |t|
     t.string "action", null: false
     t.string "trackable_type"

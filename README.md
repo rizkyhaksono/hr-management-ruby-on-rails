@@ -47,14 +47,14 @@ Aplikasi web berbasis Ruby on Rails untuk mengelola data karyawan, absensi, dan 
 
 | Komponen       | Versi           |
 |----------------|-----------------|
-| Ruby           | 3.3.0           |
-| Rails          | ~> 7.2.0        |
+| Ruby           | 3.3.14          |
+| Rails          | ~> 8.1.2        |
 | SQLite         | >= 3.8.0        |
 | Node.js        | (opsional, untuk asset pipeline) |
 
 ### Dependensi Sistem
 
-- **Ruby 3.3.0** — [rbenv](https://github.com/rbenv/rbenv) atau [rvm](https://rvm.io/) disarankan
+- **Ruby 3.3.14** — [rbenv](https://github.com/rbenv/rbenv) atau [rvm](https://rvm.io/) disarankan
 - **SQLite3** — Database default
 - **Bundler** — Untuk dependency management
 
@@ -69,16 +69,16 @@ git clone <repository-url>
 cd ruby-on-rails-tutorial
 ```
 
-### 2. Pastikan Ruby 3.3.0 Terpasang
+### 2. Pastikan Ruby 3.3.14 Terpasang
 
 ```bash
 # Menggunakan rbenv
-rbenv install 3.3.0
-rbenv local 3.3.0
+rbenv install 3.3.14
+rbenv local 3.3.14
 
 # Atau dengan rvm
-rvm install 3.3.0
-rvm use 3.3.0
+rvm install 3.3.14
+rvm use 3.3.14
 ```
 
 ### 3. Instalasi Dependensi

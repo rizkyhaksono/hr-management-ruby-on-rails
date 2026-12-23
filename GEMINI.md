@@ -1,10 +1,10 @@
 # HR System - Instruksi untuk Gemini
 
-Aplikasi **Ruby on Rails 7.2** untuk manajemen HR (karyawan, absensi, cuti).
+Aplikasi **Ruby on Rails 8.1** untuk manajemen HR (karyawan, absensi, cuti).
 
 ## Tech Stack
 
-- Ruby 3.3.0, Rails 7.2, SQLite
+- Ruby 3.3.14, Rails 8.1, SQLite
 - Stimulus, Turbo, Chart.js, Importmap
 - Propshaft, Inter font
 - UI bahasa Indonesia
