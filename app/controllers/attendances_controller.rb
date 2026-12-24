@@ -104,9 +104,9 @@ class AttendancesController < ApplicationController
   def generate_csv(attendances)
     require "csv"
     CSV.generate(headers: true) do |csv|
-      csv << ["Karyawan", "Tanggal", "Jam Masuk", "Jam Keluar", "Durasi", "Status", "Catatan"]
+      csv << [ "Karyawan", "Tanggal", "Jam Masuk", "Jam Keluar", "Durasi", "Status", "Catatan" ]
       attendances.each do |a|
-        csv << [a.employee.full_name, a.date, a.check_in&.strftime("%H:%M"), a.check_out&.strftime("%H:%M"), a.working_hours_text, a.status, a.notes]
+        csv << [ a.employee.full_name, a.date, a.check_in&.strftime("%H:%M"), a.check_out&.strftime("%H:%M"), a.working_hours_text, a.status, a.notes ]
       end
     end
   end

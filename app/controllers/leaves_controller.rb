@@ -81,9 +81,9 @@ class LeavesController < ApplicationController
   def generate_csv(leaves)
     require "csv"
     CSV.generate(headers: true) do |csv|
-      csv << ["Karyawan", "Tipe Cuti", "Tanggal Mulai", "Tanggal Selesai", "Durasi", "Alasan", "Status", "Disetujui Oleh"]
+      csv << [ "Karyawan", "Tipe Cuti", "Tanggal Mulai", "Tanggal Selesai", "Durasi", "Alasan", "Status", "Disetujui Oleh" ]
       leaves.each do |l|
-        csv << [l.employee.full_name, l.leave_type.humanize, l.start_date, l.end_date, l.duration_text, l.reason, l.status.humanize, l.approved_by]
+        csv << [ l.employee.full_name, l.leave_type.humanize, l.start_date, l.end_date, l.duration_text, l.reason, l.status.humanize, l.approved_by ]
       end
     end
   end

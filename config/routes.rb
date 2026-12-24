@@ -16,7 +16,7 @@ Rails.application.routes.draw do
     end
   end
 
-  resources :reports, only: [:index]
+  resources :reports, only: [ :index ]
   get "search", to: "search#index"
 
   get "up" => "rails/health#show", as: :rails_health_check
