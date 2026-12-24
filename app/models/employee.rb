@@ -37,7 +37,7 @@ class Employee < ApplicationRecord
   end
 
   def total_leaves_this_year
-    leaves.where("start_date >= ?", Date.current.beginning_of_year).where(status: [:approved, :pending]).sum(:days_count)
+    leaves.where("start_date >= ?", Date.current.beginning_of_year).where(status: [ :approved, :pending ]).sum(:days_count)
   end
 
   def leave_balance
@@ -47,7 +47,7 @@ class Employee < ApplicationRecord
   def leave_usage_percent
     quota = leave_quota || 12
     return 0 if quota.zero?
-    [(total_leaves_this_year.to_f / quota * 100).round, 100].min
+    [ (total_leaves_this_year.to_f / quota * 100).round, 100 ].min
   end
 
   def attendance_rate_this_month

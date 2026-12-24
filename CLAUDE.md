@@ -1,10 +1,10 @@
 # HR System - Instruksi untuk Claude
 
-Proyek ini adalah aplikasi **Ruby on Rails 7.2** untuk manajemen HR: karyawan, absensi, dan cuti.
+Proyek ini adalah aplikasi **Ruby on Rails 8.1** untuk manajemen HR: karyawan, absensi, dan cuti.
 
 ## Tech Stack
 
-- Ruby 3.3.0, Rails 7.2
+- Ruby 3.3.14, Rails 8.1
 - SQLite (dev/test)
 - Stimulus, Turbo, Chart.js, Importmap
 - Propshaft, Inter font

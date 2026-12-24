@@ -55,7 +55,7 @@ module ApplicationHelper
           else
             separator = content_tag(:span, icon(:chevron_right), class: "separator")
             link = link_to(item[:label], item[:path])
-            safe_join([link, separator])
+            safe_join([ link, separator ])
           end
         end
       )

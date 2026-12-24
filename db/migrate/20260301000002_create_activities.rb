@@ -8,7 +8,7 @@ class CreateActivities < ActiveRecord::Migration[7.2]
       t.timestamps
     end
 
-    add_index :activities, [:trackable_type, :trackable_id]
+    add_index :activities, [ :trackable_type, :trackable_id ]
     add_index :activities, :created_at
   end
 end

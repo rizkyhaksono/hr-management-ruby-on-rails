@@ -70,9 +70,9 @@ class EmployeesController < ApplicationController
   def generate_csv(employees)
     require "csv"
     CSV.generate(headers: true) do |csv|
-      csv << ["ID Karyawan", "Nama Depan", "Nama Belakang", "Email", "Telepon", "Departemen", "Jabatan", "Tanggal Masuk", "Gaji", "Status"]
+      csv << [ "ID Karyawan", "Nama Depan", "Nama Belakang", "Email", "Telepon", "Departemen", "Jabatan", "Tanggal Masuk", "Gaji", "Status" ]
       employees.each do |e|
-        csv << [e.employee_id, e.first_name, e.last_name, e.email, e.phone, e.department, e.position, e.hire_date, e.salary, e.status]
+        csv << [ e.employee_id, e.first_name, e.last_name, e.email, e.phone, e.department, e.position, e.hire_date, e.salary, e.status ]
       end
     end
   end

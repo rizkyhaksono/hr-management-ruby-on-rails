@@ -2,11 +2,11 @@
 
 ## Project
 
-Ruby on Rails 7.2 HR System: karyawan, absensi, cuti. UI bahasa Indonesia.
+Ruby on Rails 8.1 HR System: karyawan, absensi, cuti. UI bahasa Indonesia.
 
 ## Stack
 
-- Ruby 3.3.0, Rails 7.2, SQLite
+- Ruby 3.3.14, Rails 8.1, SQLite
 - Stimulus, Turbo, Chart.js, Importmap
 - Propshaft, Inter font
 

@@ -5,12 +5,12 @@ alwaysApply: true
 
 # HR System - Project Overview
 
-Aplikasi web **Ruby on Rails 7.2** untuk manajemen karyawan, absensi, dan cuti.
+Aplikasi web **Ruby on Rails 8.1** untuk manajemen karyawan, absensi, dan cuti.
 
 ## Tech Stack
 
-- **Ruby** 3.3.0
-- **Rails** 7.2
+- **Ruby** 3.3.14
+- **Rails** 8.1
 - **Database** SQLite (development/test), configurable untuk production
 - **Frontend** ERB, Stimulus.js, Turbo, Chart.js, Importmap
 - **Assets** Propshaft, Inter font
